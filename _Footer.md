@@ -1,13 +1,14 @@
-# **Contents**
-* ## **Project Work Plan**
-   [CENG407.Work.Plan.-.Team.6.Insigthio.-.Work.Plan.pdf](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/files/13257018/CENG407.Work.Plan.-.Team.6.Insigthio.-.Work.Plan.pdf)
 
-* ## **Literature Review**
-   [ceng407LiteratureReview.pdf](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/files/13257022/ceng407LiteratureReview.pdf)
+## **Contents**
+   * [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/files/13257018/CENG407.Work.Plan.-.Team.6.Insigthio.-.Work.Plan.pdf)
+   * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/files/13257022/ceng407LiteratureReview.pdf)
 
-# **Team Members**
-* EDA NUR ALTUNOK
-* EKİN NALÇACI
-* GÜNALP GÜNGÖR
-* UTKU ÖZBEK
-* ZEYNEP POLAT
+## **Team Members**
+* EDA NUR ALTUNOK - 201911008
+* EKİN NALÇACI - 202011030
+* GÜNALP GÜNGÖR - 202011026
+* UTKU ÖZBEK - 201911048
+* ZEYNEP POLAT - 202011063
+
+## **Advisor**
+* Serdar Arslan
