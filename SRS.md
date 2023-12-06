@@ -1,16 +1,16 @@
-## Overview of Functional Requirements
+## 2.3. Overview of Functional Requirements
 
 With solutions for crowd and object monitoring, Insightio is a strong platform that meets the counting and tracking needs of businesses. 
 The technical backbone of the platform is composed of a server with that directly communicates with an object tracking software.
 
-### Designing User Interfaces:
+### 2.3.1. Designing User Interfaces:
 
 * 	Account Creation: Simplified procedure for opening an account.
 * 	License Procurement: Secure and efficient commercial license acquisition.       
 * 	Camera Setup: Tracking zones and object classes are intuitively configured.
 * 	Statistics Access: User-friendly presentation of statistical data through charts.
 
-### Overview of Functional Requirements:
+### 2.3.2. Overview of Functional Requirements:
 
 * 	User authentication: Strong security to allow users to log in.
 * 	Email Verification: Safely validate user accounts' emails.
@@ -25,11 +25,11 @@ The technical backbone of the platform is composed of a server with that directl
 
 
 
-## General Constraints and Assumptions
+## 2.4. General Constraints and Assumptions
 
 Insightio operates within a framework of constraints and assumptions that influence its functionality and user interactions. Understanding these factors is crucial for a comprehensive perspective on the platform's capabilities.
                                                                                                                             
-### Constraints
+### 2.4.1. Constraints
 
 * 	Technology Compatibility: Supervision and YOLO models are integrated with Javascript, SvelteJS, Kotlin, and Python to form the foundation of Insightio. The compatibility of these technologies may impose limitations or restrictions that could affect the platform's functionality.
 
@@ -39,7 +39,7 @@ Insightio operates within a framework of constraints and assumptions that influe
 
 * 	Security Regulations: User authentication, data transmission, and system integrity all depend on adherence to security measures. Violating security protocols may compromise user data integrity and confidentiality.
 
-### Assumptions
+### 2.4.2. Assumptions
 
 * 	User Environment: It is anticipated that users will use common web browsers with JavaScript enabled to access Insightio. Any modifications to this assumed user environment could have an effect on the platform's usability and functionality.
 
