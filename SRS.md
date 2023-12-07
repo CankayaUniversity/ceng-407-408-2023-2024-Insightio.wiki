@@ -861,6 +861,45 @@ The particular functional requirements that specify how the Insightio platform b
 Use cases in Insightio represent essential functionalities that cater to the diverse needs of its users. Each use case encapsulates a specific interaction scenario within the platform, contributing to its overall functionality.
 
 ### 4.1. INS-UC-001: Dashboard Integration
+ 
+![ui drawio](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/120946670/c0e39b0b-a2ae-43b5-9742-7b39b525b821)
+
+
+
+Use Case Name: INS-UC-001
+
+Related Use Cases: INS-UC-005
+
+Actors: User, System Server
+
+Description: 
+Utilizing the Insightio platform enables seamless crowd and object counting, providing businesses with valuable statistics and insights. The process begins with creating an account and obtaining a commercial license. After registration, businesses configure cameras and optionally define restricted counting areas. Insightio then takes control of real-time counting and tracking. 
+
+The platform offers a user-friendly interface, providing access to comprehensive statistics and presenting graphs and drawings based on the user-defined time intervals. This allows businesses to make data-driven decisions, optimize operations, and gain effective insights into object counts within their operational environments.
+
+Preconditions:
+
+•	User must have internet connection
+
+•	User must have an account and must login
+
+Postconditions: -
+
+Main Flow for INS-UC-001:
+
+1.	The user logs into the Insightio platform with valid credentials.
+2.	The system authenticates the user successfully.
+3.	After successful authentication, the system displays the user dashboard.
+4.	The user navigates to the statistics section through user interface.
+5.	The system retrieves statistical data based on the configured cameras and tracking settings.
+6.	The retrieved data is presented to the user through visualizations such as charts and plots.
+
+Alternate Flow for INS-UC-001:
+
+2.a. If the user fails to authenticate, an error message is displayed, and feedback is provided to try logging in again.
+
+4.a. If the user encounters issues executing functions in the user panel due to internet or system problems, they receive an error message. 
+
 
 ### 4.2. INS-UC-002: Server-Client Communication
 
