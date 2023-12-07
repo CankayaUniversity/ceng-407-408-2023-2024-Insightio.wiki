@@ -959,6 +959,41 @@ is received.
 7.a. 	Should data transmission fail, an error is returned to the user interface.
 
 ### 4.3. INS-UC-003: AI-Driven Object Tracking
+
+![useCase_final](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/2690edd0-e9b3-4875-aa38-a7f54deab615)
+
+Use Case Name: INS-UC-003
+
+Related Use Cases: INS-UC-005
+
+Actors: User, System Server
+
+Description: In the Insightio platform workflow, the process typically unfolds with the retrieval of essential information and configurations before delving into data processing and analysis. Users initiate the setup by obtaining the camera URL, ensuring the system is connected to the relevant video source. Following this, users acquire knowledge about the available object classes, allowing them to tailor the system's tracking capabilities to their specific needs. Subsequently, users may define polygonal zones on camera images, concentrating counting efforts on specific regions of interest. Once the preliminary configurations are in place, the system proceeds to process data, involving the establishment of connections, application of advanced AI algorithms for object recognition and tracking, and the periodic update of counters when trackers are identified. This structured sequence ensures that the Insightio platform is optimally configured to efficiently count and track objects based on user-specified criteria.
+
+Preconditions:
+
+* 	The user is logged into the Insightio platform.
+* 	The user has navigated to the camera setup and configuration section.
+
+Postconditions:
+
+* 	The camera is successfully configured with the provided settings.
+* 	The system is connected to the specified video source.
+* 	Object classes are identified and available for tracking.
+* 	Polygonal zones, if defined, are established on the camera images.
+* 	The system is ready for data processing and analysis.
+
+Main Flow for INS-UC-003:
+ 
+1.	User provides the camera URL to ensure system connectivity.
+2.	User acquires information about available object classes.
+3.	User defines polygonal zones on camera images for concentrated counting efforts.
+4.	User reviews and confirms the preliminary configurations.
+5.	The system processes data by establishing connections, applying AI algorithms, and initiating the periodic update of counters when trackers are identified.
+
+Alternative Flow for INS-UC-003:
+
+5.a. If there is an issue establishing connections or applying AI algorithms, the system returns an error message, and the user interface displays the error to the user.
  
 ### 4.4. INS-UC-004: User Account Creation
 
