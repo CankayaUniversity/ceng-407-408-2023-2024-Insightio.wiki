@@ -903,6 +903,61 @@ Alternate Flow for INS-UC-001:
 
 ### 4.2. INS-UC-002: Server-Client Communication
 
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/8133af89-b259-4d40-855c-215f8c07e6e4">
+</p>
+
+Use Case Name: INS-UC-002
+
+Related Use Cases: INS-UC-003
+
+Actors: Target Counter Software, Database, UI
+
+Description: In this use case, the process begins with the user configuring the camera
+through the interface, followed by the verification of the camera device URL, which is
+then sent to the tracker software for object detection and tracking. The tracker
+software reports the total target count within the designated time frame, and this data
+is subsequently inserted or updated in the database for continuous monitoring. In the
+event of potential errors, the system is equipped to handle them effectively. If the
+camera device URL cannot be verified, an error is promptly returned to the user
+interface, ensuring transparency about the issue. Similarly, if the tracker software fails
+to send data, the server patiently waits until new data is received, preventing data
+loss. Additionally, in cases where data transmission encounters errors, the system
+ensures proper error handling by returning an error message to the user interface.
+These error-handling mechanisms contribute to the overall reliability and resilience of
+the target counting system, ensuring a smooth user experience.
+
+Preconditions:
+
+• 	Stable connection to a valid camera device.
+• 	Stable connection to database service.
+
+Postconditions:
+
+• 	Tracking target counts in the database are updated.
+• 	Alternatively, if update/insertion fails, the server waits until tracker software
+sends new data in the next time frame.
+
+Main Flow for INS-UC-002:
+
+1. 	Camera configuration is received from the user interface.
+2. 	Camera device URL is verified and sent to the tracker software.
+3. 	Tracker software performs object detection and tracking.
+4. 	In a given time frame, tracker software sends total target count at the end of
+that time frame.
+5. 	Data is received from the tracker software and is inserted or updated in the
+database.
+6. 	The same is done for the following time frame(s).
+7. 	When the user asks to see target count data, count data is transmitted to the
+user interface.
+
+Alternative Flow for INS-UC-002:
+
+2.a. 	If camera device cannot be verified with the provided URL, an error is returned to the user interface.
+4.a. 	If the tracker software fails to send the data, the server waits until new data
+is received.
+7.a. 	Should data transmission fail, an error is returned to the user interface.
+
 ### 4.3. INS-UC-003: AI-Driven Object Tracking
  
 ### 4.4. INS-UC-004: User Account Creation
