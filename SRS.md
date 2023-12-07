@@ -904,7 +904,7 @@ Alternate Flow for INS-UC-001:
 ### 4.2. INS-UC-002: Server-Client Communication
 
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/8133af89-b259-4d40-855c-215f8c07e6e4">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/0e6e939a-e460-4d99-9418-e310c7d356a9">
 </p>
 
 Use Case Name: INS-UC-002
@@ -929,13 +929,13 @@ the target counting system, ensuring a smooth user experience.
 
 Preconditions:
 
-• 	Stable connection to a valid camera device.
-• 	Stable connection to database service.
+* 	Stable connection to a valid camera device.
+* 	Stable connection to database service.
 
 Postconditions:
 
-• 	Tracking target counts in the database are updated.
-• 	Alternatively, if update/insertion fails, the server waits until tracker software
+* 	Tracking target counts in the database are updated.
+* 	Alternatively, if update/insertion fails, the server waits until tracker software
 sends new data in the next time frame.
 
 Main Flow for INS-UC-002:
