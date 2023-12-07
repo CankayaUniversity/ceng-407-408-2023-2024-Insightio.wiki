@@ -1,4 +1,4 @@
-## 1. Introduction  
+# 1. Introduction  
 The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to establish an account, acquire a commercial license, set up cameras, and define the classes of tracked objects. In this section, Insightio is described in broad strokes.
 
 ## 1.1. Purpose
@@ -13,9 +13,9 @@ A business looking to use the platform must first create an account and purchase
 Once a customer defines and configures cameras on the platform, they can access statistics related to the previously determined object counts. When camera configurations are complete, Insightio performs the real counting and tracking of objects. The data on the number of objects captured by the platform is processed to create visualizations, such as graphs and drawings, presenting statistics based on the preferred time frame (day, week, month, year, etc.) for the user.
               
 
-## 2. General Description
+# 2. General Description
 
-##  2.1. Glossary   
+## 2.1. Glossary   
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
