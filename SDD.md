@@ -1,6 +1,48 @@
 ## 1. Introduction
+The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to create an account, obtain a commercial license, set up cameras, and define classes for monitored objects. This section explains the system design and user perspective of Insightio.
+### 1.1. Purpose
+Software Design Document provides a comprehensive overview of the architecture and system design of the Insightio application. In this document, functionality and system design are explained from the user's perspective. Its purpose is to offer users a holistic view.
+### 1.2. Definitions
+<html>
+<head>
+	
+	
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr">
+<dl>
+	<dd>
+	
+Name | Definitions
+-- | --
+User | Individuals 				who use and 				interact with 				the application 				for various 				purposes.
+Actor | Any 				entity, 				including 				users 				or 				other 				software 				 				systems, 				that 				interacts 				with the 				primary system.
+Object 				Detection | A 				computer 				vision 				technique 				that 				enables 				systems 				 				to 				identify 				objects 				in 				digital 				images, 				videos, and 				visual inputs.
+Computer 				Vision | A subfield of Artificial 				Intelligence focused on 				making 				systems 				see 				and 				recognize objects 				using visual 				inputs.
+YOLO 				Models | YOLO 				Models 				are 				a 				type 				of 				object 				detection 				algorithm 				used 				in 				computer 				vision.
+Javascript | A 				scripting language commonly used to enhance 				the 				interactivity 				and 				functionality of 				web pages.
+SvelteJS | A 				JavaScript 				framework used 				to 				build 				user 				 				interfaces.
+Kotlin | A 				programming 				language 				often 				used 				for 				developing Android 				applications.
+Python | A 				versatile programming language widely used for 				various applications.
+Database | Organized 				collection of 				structured 				data, storing user 				settings, camera 				configurations, and 				statistical data 				for 				local processing 				in Insightio.
+System 				Server | Component 				managing licenses 				in the 				current 				 				Insightio 				design, with potential future integration for 				enhanced license 				control and 				cloud-based 				solutions.
 
+
+</dl>
+</body>
+</html>
 ## 2. System Overview
+
+The system is designed as a comprehensive platform offering users crowd and object counting capabilities, providing valuable statistical insights to businesses. Operating under the brand name "Insightio," the platform is accessible through a user-friendly web interface and offers simplicity from account creation to data analysis with the business-specific account.
+
+Users engage with Insightio by creating accounts, a straightforward process involving the provision of basic details such as email addresses, usernames, and secure passwords. Users must extend their accounts by procuring licenses during the registration process, each associated with a unique license key.
+
+The core functionality of Insightio revolves around real-time counting and tracking. Upon successful account creation and license procurement, users can configure cameras, define tracking settings, and initiate the counting process. The platform seamlessly communicates with cameras, retrieves data, and employs advanced AI algorithms for object recognition and tracking.
+
+Users have the flexibility to configure cameras, provide device URLs, choose target classes, and define capture zones for concentrated counting efforts. The server manages the
+
+distribution of camera settings to the counting software, ensuring accurate and reliable recording based on user-configured parameters.
+
+In summary, Insightio is a versatile platform that caters to the needs of businesses seeking to leverage crowd and object counting for informed decision-making. With its user- centric design, robust functionality, and emphasis on real-time data analysis, Insightio stands as a valuable tool for businesses across various industries.
 
 ## 3. System Design
 
