@@ -1,0 +1,15 @@
+# Planning
+* [Home][home]
+* [Work Plan][workplan]
+# Main Documentation
+* [Literature Review][literaturereview]
+* [SRS][srs]
+* [SDD][sdd]
+* [Website][website]
+
+[home]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Home
+[workplan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Ceng‐407-Project-Work-Plan
+[literaturereview]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Literature-Review
+[srs]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SRS
+[sdd]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SDD
+[website]: https://cankayauniversity.github.io/ceng-407-408-2023-2024-Insightio/#what-is-insightio
