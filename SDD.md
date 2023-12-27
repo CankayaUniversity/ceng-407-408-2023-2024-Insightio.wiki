@@ -18,7 +18,9 @@ While the current architecture primarily focuses on local data handling and proc
 
 ### 3.2. Decomposition Description
 
-![ClassDiagramTransparent-Git](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/72575433/dcbda1c6-0360-4a65-b71e-45a0fd19569a)
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/72575433/4488e4b2-e3de-4e99-adc2-4188461d1b31">
+</p>
 
 ## 4. System Modelling
 
