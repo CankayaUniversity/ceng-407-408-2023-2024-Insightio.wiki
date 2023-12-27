@@ -89,7 +89,7 @@ While the current architecture primarily focuses on local data handling and proc
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/caf90fba-c92c-4a9d-bdea-27f3a148256d">
 
-#### 4.2.3. INS-UC-002 Activity Diagram
+#### 4.2.2. INS-UC-002 Activity Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/1881dd4b-d14d-4f04-8ec4-6c387dd7080d">
 
 
