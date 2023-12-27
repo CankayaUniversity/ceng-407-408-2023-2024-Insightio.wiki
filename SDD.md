@@ -45,6 +45,12 @@ In summary, Insightio is a versatile platform that caters to the needs of busine
 
 ## 3. System Design
 
+Insightio's system architecture is designed to support desktop applications, with the
+main purpose of providing businesses object counting and tracking solutions. Along with its
+3 layered architecture, this design choice allows the application to be deployed locally on
+clients, offering centralized enhanced control, reduced dependency and direct management of
+data processing.
+
 ### 3.1. Architectural Design
 
 Insightio's system architecture is conceived to empower a desktop application aimed at providing businesses with crowd and object counting and tracking solutions. This design choice allows the application to run locally on a client's machine, offering enhanced control and direct management of data processing.
@@ -76,6 +82,16 @@ While the current architecture primarily focuses on local data handling and proc
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/120946670/7747eb17-6753-415d-ae7c-048629bfb8f2">
 </p>
+
+### 4.2. INS-UC-002: Client-Server Communication
+
+#### 4.2.1. INS-UC-002 Sequence Diagram
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/caf90fba-c92c-4a9d-bdea-27f3a148256d">
+
+#### 4.2.3. INS-UC-002 Activity Diagram
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/1881dd4b-d14d-4f04-8ec4-6c387dd7080d">
+
 
 ### 4.4. INS-UC-004: User Account Creation
 
