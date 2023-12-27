@@ -24,23 +24,23 @@ While the current architecture primarily focuses on local data handling and proc
 
 ### 4.4. INS-UC-004: User Account Creation
 
-### Sequence Diagram
+### 4.4.1. INS-UC-004 Sequence Diagram
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/824f917e-3f01-4364-bc8f-493b23234c38">
 </p>
 
-### Activity Diagram
+### 4.4.2. INS-UC-004 Activity Diagram
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/fb43cfd7-7230-4df1-a300-70d890965759">
 </p>
 
 ### 4.5. INS-UC-005: Camera Configuration
-### Sequence Diagram
+### 4.5.1. INS-UC-005 Sequence Diagram
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/cb62cf70-5a79-4c99-8bd3-320b9edcbad7">
 </p>
 
-### Activity Diagram
+### 4.5.2. INS-UC-005 Activity Diagram
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/7793ae10-d9d6-492e-8759-fc21997beb25">
 </p>
