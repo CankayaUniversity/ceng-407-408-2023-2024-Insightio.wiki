@@ -1,16 +1,16 @@
-## Planning
-#### [Home][home]
+# Planning
+### [Home][home]
 
-#### [Work Plan][workplan]
+### [Work Plan][workplan]
 
-## Main Documentation
-#### [Literature Review][literaturereview]
+# Main Documentation
+### [Literature Review][literaturereview]
 
-#### [SRS][srs]
+### [SRS][srs]
 
-#### [SDD][sdd]
+### [SDD][sdd]
 
-#### [Website][website]
+### [Website][website]
 
 [home]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Home
 [workplan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Ceng‐407-Project-Work-Plan
