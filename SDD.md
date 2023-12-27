@@ -30,6 +30,7 @@ System 				Server | Component 				managing licenses 				in the 				current 				 
 </dl>
 </body>
 </html>
+ 
 ## 2. System Overview
 
 The system is designed as a comprehensive platform offering users crowd and object counting capabilities, providing valuable statistical insights to businesses. Operating under the brand name "Insightio," the platform is accessible through a user-friendly web interface and offers simplicity from account creation to data analysis with the business-specific account.
@@ -38,9 +39,7 @@ Users engage with Insightio by creating accounts, a straightforward process invo
 
 The core functionality of Insightio revolves around real-time counting and tracking. Upon successful account creation and license procurement, users can configure cameras, define tracking settings, and initiate the counting process. The platform seamlessly communicates with cameras, retrieves data, and employs advanced AI algorithms for object recognition and tracking.
 
-Users have the flexibility to configure cameras, provide device URLs, choose target classes, and define capture zones for concentrated counting efforts. The server manages the
-
-distribution of camera settings to the counting software, ensuring accurate and reliable recording based on user-configured parameters.
+Users have the flexibility to configure cameras, provide device URLs, choose target classes, and define capture zones for concentrated counting efforts. The server manages the distribution of camera settings to the counting software, ensuring accurate and reliable recording based on user-configured parameters.
 
 In summary, Insightio is a versatile platform that caters to the needs of businesses seeking to leverage crowd and object counting for informed decision-making. With its user- centric design, robust functionality, and emphasis on real-time data analysis, Insightio stands as a valuable tool for businesses across various industries.
 
