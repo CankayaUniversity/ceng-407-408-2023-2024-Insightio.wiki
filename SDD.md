@@ -66,6 +66,18 @@ While the current architecture primarily focuses on local data handling and proc
 
 ## 4. System Modelling
 
+### 4.1. INS-UC-001: Dashboard Integration
+
+#### 4.1.1. INS-UC-001 Sequence Diagram
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/120946670/f4af8f4c-ad16-4d89-880f-1cb34746113d">
+</p>
+
+#### 4.1.2. INS-UC-001 Activity Diagram
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/120946670/7747eb17-6753-415d-ae7c-048629bfb8f2">
+</p>
+
 ### 4.4. INS-UC-004: User Account Creation
 
 #### 4.4.1. INS-UC-004 Sequence Diagram
