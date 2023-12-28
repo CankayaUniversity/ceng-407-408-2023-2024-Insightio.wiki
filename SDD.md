@@ -93,6 +93,17 @@ While the current architecture primarily focuses on local data handling and proc
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/1881dd4b-d14d-4f04-8ec4-6c387dd7080d">
 
 
+### 4.3. INS-UC-003: Client-Server Communication
+
+#### 4.3.1. INS-UC-003 Sequence Diagram
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/bc35deeb-1653-4e8c-b146-a7badd5569f6">
+
+#### 4.3.2. INS-UC-003 Activity Diagram
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/fb2d09ee-c972-4de3-923e-1ff5e70ca524">
+
+
 ### 4.4. INS-UC-004: User Account Creation
 
 #### 4.4.1. INS-UC-004 Sequence Diagram
