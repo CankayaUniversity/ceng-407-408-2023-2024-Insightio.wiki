@@ -93,7 +93,7 @@ While the current architecture primarily focuses on local data handling and proc
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/1881dd4b-d14d-4f04-8ec4-6c387dd7080d">
 
 
-### 4.3. INS-UC-003: Client-Server Communication
+### 4.3. INS-UC-003: AI-Driven Object Tracking
 
 #### 4.3.1. INS-UC-003 Sequence Diagram
 <p align="center">
