@@ -25,7 +25,9 @@ Kotlin | A 				programming 				language 				often 				used 				for 				developin
 Python | A 				versatile programming language widely used for 				various applications.
 Database | Organized 				collection of 				structured 				data, storing user 				settings, camera 				configurations, and 				statistical data 				for 				local processing 				in Insightio.
 System 				Server | Component 				managing licenses 				in the 				current 				 				Insightio 				design, with potential future integration for 				enhanced license 				control and 				cloud-based 				solutions.
-
+IP | Internet protocol
+Id | Unique Identifier
+UI | Interface between the user and the application
 
 </dl>
 </body>
