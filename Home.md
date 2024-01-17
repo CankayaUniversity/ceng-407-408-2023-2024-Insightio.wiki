@@ -4,7 +4,7 @@
    * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Literature-Review)
    * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SRS)
    * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SDD)
-   * [Website](https://cankayauniversity.github.io/ceng-407-408-2023-2024-Insightio/#what-is-insightio)
+   * [Website](https://cankayauniversity.github.io/ceng-407-408-2023-2024-Insightio/)
    * [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Report-407)
 
 ## **Team Members**
