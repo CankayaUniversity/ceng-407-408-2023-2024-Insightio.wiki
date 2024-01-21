@@ -14,7 +14,7 @@
 
 ### [Project Report 407][projectreport]
 
-### [Project Presentation Ceng407 ][projectpresentation]
+### [Project Presentation 407 ][projectpresentation]
 
 [home]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Home
 [workplan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Ceng‐407-Project-Work-Plan
