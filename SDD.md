@@ -89,10 +89,12 @@ While the current architecture primarily focuses on local data handling and proc
 
 #### 4.2.1. INS-UC-002 Sequence Diagram
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/caf90fba-c92c-4a9d-bdea-27f3a148256d">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/0226f1c4-56df-4365-bbfb-a0b15189429c">
+
 
 #### 4.2.2. INS-UC-002 Activity Diagram
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/100304047/1881dd4b-d14d-4f04-8ec4-6c387dd7080d">
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/f34e0d63-1c33-4c9e-b933-d61efb47bdb0">
 
 
 ### 4.3. INS-UC-003: AI-Driven Object Tracking
