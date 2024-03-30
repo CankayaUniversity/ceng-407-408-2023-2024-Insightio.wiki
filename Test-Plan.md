@@ -23,7 +23,7 @@ This document contains the test design specifications, the test cases in accorda
 | SP      | Security and Performance         |
 | CUDA    | Compute Unified Device Architecture |
 
-## Features To Be Tested
+## 2. Features To Be Tested
 
 In this section, we will explain our test plan and provide general information of the test cases for the distinctive aspects of our project.
 
