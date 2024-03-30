@@ -43,7 +43,7 @@ Using cutting-edge artificial intelligence algorithms, AI-Driven Object Tracking
 
 The purpose of Security and Performance Testing is to evaluate how well the Insightio platform safeguards user data and performs under different load scenarios. This entails testing the system's response times to guarantee quick data processing, the strength of password hashing algorithms for safe authentication, and RAM optimization to keep performance levels high without sacrificing security or speed.
 
-## Features Not To Be Tested
+## 3. Features Not To Be Tested
 
 In this section, we described features that will not be tested.
 
