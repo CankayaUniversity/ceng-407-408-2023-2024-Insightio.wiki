@@ -96,13 +96,13 @@ Based on the object tracking data collected, it provides users with statistical 
 
 #### 6.1.2 Test Cases
 
-Here list all the related test cases for this feature
 
-| TC ID   | Requirements                                                      | Priority | Scenario Description                                                     |
-|---------|--------------------------------------------------------------------|----------|--------------------------------------------------------------------------|
-| UI.AE.01| | M        |Enter a valid user account picture, name, surname, email and password. |
-| UI.CS.01| | H        |Select camera then enter a camera name and type. Finally, to draw zones select the target|
-| UI.SD.01| | M        |Displaying statistics with charts based on the configured cameras and tracking settings. |
+
+| TC ID   | Priority | Scenario Description                                                     |
+|---------|----------|--------------------------------------------------------------------------|
+| UI.AE.01| M        |Enter a valid user account picture, name, surname, email and password. |
+| UI.CS.01| H        |Select camera then enter a camera name and type. Finally, to draw zones select the target|
+| UI.SD.01| M        |Displaying statistics with charts based on the configured cameras and tracking settings. |
 
 ### 6.2 Client-Server Communication
 
@@ -118,15 +118,15 @@ Oversees the safe exchange of login credentials between the client and server, e
 
 #### 6.2.2 Test Cases
 
-Here list all the related test cases for this feature
 
-| TC ID   | Requirements | Priority | Scenario Description                                      |
-|---------|--------------|----------|-----------------------------------------------------------|
-| CS.CC.01|              | H        | Add a camera which is not already in db.                  |
-| CS.CC.02|              | H        | Add a camera which already exists.                        |
-| CS.CC.03|              | M        | Edit a camera.                                            |
-| CS.AU.01|              | H        | Enter invalid credentials for login.                      |
-| CS.AU.02|              | H        | Enter valid credentials for login.                        |
+
+| TC ID   | Priority | Scenario Description                                      |
+|---------|----------|-----------------------------------------------------------|
+| CS.CC.01|     H    | Add a camera which is not already in db.                  |
+| CS.CC.02|     H    | Add a camera which already exists.                        |
+| CS.CC.03|     M    | Edit a camera.                                            |
+| CS.AU.01|     H    | Enter invalid credentials for login.                      |
+| CS.AU.02|     H    | Enter valid credentials for login.                        |
 
 ### 6.3 AI Driven Object Tracking (AI)
 
@@ -151,13 +151,13 @@ Utilizes real-time object recognition techniques to identify and classify object
 
 #### 6.3.2 Test Cases
 
-| TC ID     | Requirements | Priority | Scenario Description                                                                                         |
-|-----------|--------------|----------|--------------------------------------------------------------------------------------------------------------|
-| AI.ZD.01  |              | H        | Verify that users can accurately define polygonal zones on camera images for targeted object tracking.      |
-| AI.OCT.01 |              | H        | Ensure that the system accurately identifies, counts, and tracks specific objects throughout the defined zones using AI algorithms. |
-| AI.OCT.02 |              | M        | Verify that the system maintains accurate object tracking even in low-light conditions or with partially obscured objects. |
-| AI.DA.01  |              | H        | Validate that the object counting and tracking process consistently achieves high accuracy through continuous algorithm improvements. |
-| AI.RTOR.0.1|             | H        | Verify that the system can accurately recognize and classify objects in real-time, maintaining high accuracy. |
+| TC ID     | Priority | Scenario Description                                                                                         |
+|-----------|----------|--------------------------------------------------------------------------------------------------------------|
+| AI.ZD.01  | H        | Verify that users can accurately define polygonal zones on camera images for targeted object tracking.      |
+| AI.OCT.01 | H        | Ensure that the system accurately identifies, counts, and tracks specific objects throughout the defined zones using AI algorithms. |
+| AI.OCT.02 | M        | Verify that the system maintains accurate object tracking even in low-light conditions or with partially obscured objects. |
+| AI.DA.01  | H        | Validate that the object counting and tracking process consistently achieves high accuracy through continuous algorithm improvements. |
+| AI.RTOR.0.1|H        | Verify that the system can accurately recognize and classify objects in real-time, maintaining high accuracy. |
 
 ### 6.4 Security and Performance
 
@@ -185,15 +185,15 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 
 #### 6.4.2 Test Cases
 
-Here list all the related test cases for this feature.
 
-| TC ID   | Requirements | Priority | Scenario Description                                                                                                                |
-|---------|--------------|----------|-------------------------------------------------------------------------------------------------------------------------------------|
-| SP.RT.01|              | H        | Test the system's response time to queries and ensure it meets performance benchmarks for seamless user experience.                 |
-| SP.RT.02|              | M        | Verify that the application effectively manages RAM usage to optimize system resources without compromising performance.            |
-| SP.PH.01|              | H        | Ensure that user passwords are securely hashed to protect against unauthorized access and data breaches.                             |
-| SP.AC.01|              | H        | Verify that access controls are enforced consistently across all system features, preventing unauthorized access to sensitive data. |
-| SP.AL.01|              | M        | Validate that audit logs capture all user actions and system events accurately.                                                     |
+
+| TC ID   | Priority | Scenario Description                                                                                                                |
+|---------|----------|-------------------------------------------------------------------------------------------------------------------------------------|
+| SP.RT.01| H        | Test the system's response time to queries and ensure it meets performance benchmarks for seamless user experience.                 |
+| SP.RT.02| M        | Verify that the application effectively manages RAM usage to optimize system resources without compromising performance.            |
+| SP.PH.01| H        | Ensure that user passwords are securely hashed to protect against unauthorized access and data breaches.                             |
+| SP.AC.01| H        | Verify that access controls are enforced consistently across all system features, preventing unauthorized access to sensitive data. |
+| SP.AL.01| M        | Validate that audit logs capture all user actions and system events accurately.                                                     |
 
 ## 7. Detailed Test Cases
 
@@ -207,11 +207,11 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed| 2 Minutes |
 | Dependency           | Login into application test cases should pass. |
 | Setup                | Application must be provided. |
-| Procedure            | - [A01] Go to Account page. |
-|                      | - [A02] Enter an account picture by choosing file from computer. |
-|                      | - [A03] Enter a valid username, surname, email and password. |
-|                      | - [A04] Click on the “Save” button. |
-|                      | - [V01] Observe that the edit is successful and the account information has changed. |
+| Procedure            | -  Go to Account page. |
+|                      | -  Enter an account picture by choosing file from computer. |
+|                      | -  Enter a valid username, surname, email and password. |
+|                      | -  Click on the “Save” button. |
+|                      | -  Observe that the edit is successful and the account information has changed. |
 | Cleanup              | Close the application |
 
 ### 7.2 UI.CS.01
@@ -224,13 +224,13 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 3 Minutes |
 | Dependency | Selecting targets must be done before drawing the zones. |
 | Setup | Application and at least one camera must be provided. |
-| Procedure | - [A01] Go to Camera Configuration page. |
-|           | - [A02] Enter a camera name. |
-|           | - [A03] Choose Camera Type. |
-|           | - [A04] Select a Camera. |
-|           | - [A05] Select Targets. |
-|           | - [A06] Draw Zones. |
-|           | - [V01] Observe that the configuration is successful and the camera setup successfully made. |
+| Procedure | -  Go to Camera Configuration page. |
+|           | -  Enter a camera name. |
+|           | -  Choose Camera Type. |
+|           | -  Select a Camera. |
+|           | -  Select Targets. |
+|           | -  Draw Zones. |
+|           | -  Observe that the configuration is successful and the camera setup successfully made. |
 | Cleanup | Close the application |
 
 ### 7.3 UI.SD.01
@@ -243,12 +243,12 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 1 Minute |
 | Dependency | Selecting targets and time frame must be done before displaying statistics. |
 | Setup | Application and at least one camera view must be provided. |
-| Procedure | - [A01] Go to the Dashboard page. |
-|           | - [A02] Pick a camera view (if you have more than one camera that has been set). |
-|           | - [A03] Select target. |
-|           | - [A04] Select time frame to display specific data. |
-|           | - [A05] Select Chart type to display. |
-|           | - [V01] Observe that the display statistics are successful and accurate. |
+| Procedure | -  Go to the Dashboard page. |
+|           | -  Pick a camera view (if you have more than one camera that has been set). |
+|           | -  Select target. |
+|           | -  Select time frame to display specific data. |
+|           | -  Select Chart type to display. |
+|           | -  Observe that the display statistics are successful and accurate. |
 | Cleanup | Close the application |
 
 ### 7.4 CS.CC.01
@@ -261,13 +261,13 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 5 Minutes |
 | Dependency | Camera name, type, and selected targets must be provided |
 | Setup | Application and at least one camera must be provided |
-| Procedure | - [A01] Go to the Camera Configuration page. |
-|           | - [A02] Enter a camera name. |
-|           | - [A03] Select a camera type. |
-|           | - [A04] Select a camera. |
-|           | - [A05] Select Targets. |
-|           | - [A06] Draw Zones. |
-|           | - [V01] Observe that the settings for the new camera transmitted to the server successfully. |
+| Procedure | -  Go to the Camera Configuration page. |
+|           | -  Enter a camera name. |
+|           | -  Select a camera type. |
+|           | -  Select a camera. |
+|           | -  Select Targets. |
+|           | -  Draw Zones. |
+|           | -  Observe that the settings for the new camera transmitted to the server successfully. |
 | Cleanup | Close the application |
 
 ### 7.5 CS.CC.02
@@ -280,13 +280,13 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 5 Minutes |
 | Dependency | Camera name, type, and selected targets must be provided |
 | Setup | Application and at least one camera that is already saved in the system must be provided |
-| Procedure | - [A01] Go to the Camera Configuration page. |
-|           | - [A02] Enter a camera name. |
-|           | - [A03] Select a camera type. |
-|           | - [A04] Select a camera that is already selected and saved to the database. |
-|           | - [A05] Select Targets. |
-|           | - [A06] Draw Zones. |
-|           | - [V01] Observe that the application is not allowing for the new camera configuration with the same camera from the device. |
+| Procedure | -  Go to the Camera Configuration page. |
+|           | -  Enter a camera name. |
+|           | -  Select a camera type. |
+|           | -  Select a camera that is already selected and saved to the database. |
+|           | -  Select Targets. |
+|           | -  Draw Zones. |
+|           | -  Observe that the application is not allowing for the new camera configuration with the same camera from the device. |
 | Cleanup | Close the application |
 
 ### 7.6 CS.CC.03
@@ -299,13 +299,13 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 3 Minutes |
 | Dependency | Existing Camera Configuration must be provided |
 | Setup | Application and at least one camera configuration must be provided |
-| Procedure | - [A01] Go to the Camera Configuration page. |
-|           | - [A02] Select Edit Option from the panel. |
-|           | - [A03] Select a camera configuration that already exists in the device. |
-|           | - [A04] Enter a camera name. |
-|           | - [A05] Select Targets. |
-|           | - [A06] Draw Zones. |
-|           | - [V01] Observe that the edited settings for the camera are transmitted to the server successfully. |
+| Procedure | -  Go to the Camera Configuration page. |
+|           | -  Select Edit Option from the panel. |
+|           | -  Select a camera configuration that already exists in the device. |
+|           | -  Enter a camera name. |
+|           | -  Select Targets. |
+|           | -  Draw Zones. |
+|           | -  Observe that the edited settings for the camera are transmitted to the server successfully. |
 | Cleanup | Close the application |
 
 ### 7.7 CS.AU.01
@@ -318,11 +318,11 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 2 Minutes |
 | Dependency | - |
 | Setup | Application must be provided |
-| Procedure | - [A01] Go to the Login page. |
-|           | - [A02] Enter invalid username. |
-|           | - [A03] Enter invalid password. |
-|           | - [A04] Click the login button. |
-|           | - [V01] Observe that logging in to the application with invalid credentials is not allowed by the server. |
+| Procedure | -  Go to the Login page. |
+|           | -  Enter invalid username. |
+|           | -  Enter invalid password. |
+|           | -  Click the login button. |
+|           | -  Observe that logging in to the application with invalid credentials is not allowed by the server. |
 | Cleanup | Close the application |
 
 ### 7.8 CS.AU.02
@@ -335,11 +335,11 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 2 Minutes |
 | Dependency | User must exist in the database |
 | Setup | Application must be provided |
-| Procedure | - [A01] Go to the Login page. |
-|           | - [A02] Enter valid username. |
-|           | - [A03] Enter valid password. |
-|           | - [A04] Click the login button. |
-|           | - [V01] Observe that logging in to the application with valid credentials is done. |
+| Procedure | -  Go to the Login page. |
+|           | -  Enter valid username. |
+|           | -  Enter valid password. |
+|           | -  Click the login button. |
+|           | -  Observe that logging in to the application with valid credentials is done. |
 | Cleanup | Close the application |
 
 ### 7.9 AI.ZD.01
@@ -352,11 +352,11 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 10 minutes |
 | Dependency | User must have access to camera configuration settings |
 | Setup | User must be logged into the application with access to camera configuration settings |
-| Procedure | - [A01] Navigate to the Camera Configuration page. |
-|           | - [A02] Enter the camera name. |
-|           | - [A03] Select a camera type. |
-|           | - [A04] Draw polygonal zones on camera images to define tracking areas. |
-|           | - [V01] Observe that the system allows users to accurately define polygonal zones without encountering any errors. |
+| Procedure | -  Navigate to the Camera Configuration page. |
+|           | -  Enter the camera name. |
+|           | -  Select a camera type. |
+|           | -  Draw polygonal zones on camera images to define tracking areas. |
+|           | -  Observe that the system allows users to accurately define polygonal zones without encountering any errors. |
 | Cleanup | Close the application |
 
 ### 7.10 AI.OCT.01
@@ -369,10 +369,10 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 15 minutes |
 | Dependency | User must have access to object tracking settings |
 | Setup | User must be logged into the application with access to object tracking settings |
-| Procedure | - [A01] Navigate to the Object Tracking page. |
-|           | - [A02] Select the desired object classes for tracking. |
-|           | - [A03] Draw polygonal zones on camera images to define tracking areas. |
-|           | - [V01] Observe that the system accurately identifies and tracks specific objects within the defined zones without errors. |
+| Procedure | -  Navigate to the Object Tracking page. |
+|           | -  Select the desired object classes for tracking. |
+|           | -  Draw polygonal zones on camera images to define tracking areas. |
+|           | -  Observe that the system accurately identifies and tracks specific objects within the defined zones without errors. |
 | Cleanup | Close the application |
 
 ### 7.11 AI.OCT.02
@@ -385,10 +385,10 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 15 minutes |
 | Dependency | User must have access to object tracking settings |
 | Setup | User must be logged into the application with access to object tracking settings |
-| Procedure | - [A01] Navigate to the Object Tracking page. |
-|           | - [A02] Select the desired object classes for tracking. |
-|           | - [A03] Draw polygonal zones on camera images to define tracking areas. |
-|           | - [V01] Observe that the system accurately maintains object tracking even in low-light conditions or with partially obscured objects. |
+| Procedure | -  Navigate to the Object Tracking page. |
+|           | -  Select the desired object classes for tracking. |
+|           | -  Draw polygonal zones on camera images to define tracking areas. |
+|           | -  Observe that the system accurately maintains object tracking even in low-light conditions or with partially obscured objects. |
 | Cleanup | Close the application |
 
 ### 7.12 AI.DA.01
@@ -401,10 +401,10 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 20 minutes |
 | Dependency | User must have access to object tracking settings |
 | Setup | User must be logged into the application with access to object tracking settings |
-| Procedure | - [A01] Navigate to the Object Tracking page. |
-|           | - [A02] Select the desired object classes for tracking. |
-|           | - [A03] Draw polygonal zones on camera images to define tracking areas. |
-|           | - [V01] Observe that the system consistently achieves high accuracy in object counting and tracking without errors. |
+| Procedure | -  Navigate to the Object Tracking page. |
+|           | -  Select the desired object classes for tracking. |
+|           | -  Draw polygonal zones on camera images to define tracking areas. |
+|           | -  Observe that the system consistently achieves high accuracy in object counting and tracking without errors. |
 | Cleanup | Close the application |
 
 ### 7.13 AI.RTOR.01
@@ -418,9 +418,9 @@ Here list all the related test cases for this feature.
 | Dependency | User must have access to real-time object recognition settings. |
 | Setup     | User must be logged into the application with access to object tracking settings. |
 | Procedure | | 
-|            | - [A01] Navigate to the Object Tracking page. |
-|            | - [A02] Ensure the camera feed is active and streaming. |
-|            | - [V01] Observe that the system accurately recognizes and classifies objects in real-time without errors. |
+|            | -  Navigate to the Object Tracking page. |
+|            | -  Ensure the camera feed is active and streaming. |
+|            | -  Observe that the system accurately recognizes and classifies objects in real-time without errors. |
 | Cleanup   | Close the application |
 
 ### 7.14 SP.RT.01
@@ -433,8 +433,8 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 10 minutes |
 | Dependency | User must have access to the system's query interface |
 | Setup | User must be logged into the application with access to the query interface |
-| Procedure | - [A01] Execute a query within the application. |
-|           | - [V01] Observe the system's response time and ensure it meets performance benchmarks without delays. |
+| Procedure | -  Execute a query within the application. |
+|           | -  Observe the system's response time and ensure it meets performance benchmarks without delays. |
 | Cleanup | Close the application |
 
 ### 7.15 SP.RT.02
@@ -447,8 +447,8 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 15 minutes |
 | Dependency | User must have access to system monitoring tools |
 | Setup | User must be logged into the application with access to system monitoring tools |
-| Procedure |- [A01] Monitor RAM usage while the application is running. |
-|           | - [V01] Observe that the application effectively manages RAM usage without excessive consumption or performance degradation. |
+| Procedure | -  Monitor RAM usage while the application is running. |
+|           | -  Observe that the application effectively manages RAM usage without excessive consumption or performance degradation. |
 | Cleanup | Close the application |
 
 ### 7.16 SP.PH.01
@@ -461,8 +461,8 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 5 minutes |
 | Dependency | User must have access to the password management interface |
 | Setup | User must be logged into the application with access to the password management interface |
-| Procedure | - [A01] Change the user password through the application interface. | 
-|           | - [V01] Verify that the system securely hashes the password and stores it in the database. |
+| Procedure | -  Change the user password through the application interface. | 
+|           | -  Verify that the system securely hashes the password and stores it in the database. |
 | Cleanup | Close the application |
 
 ### 7.17 SP.AC.01
@@ -475,8 +475,8 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 15 minutes |
 | Dependency | User must have access to sensitive data within the application |
 | Setup | User must be logged into the application with access to sensitive data |
-| Procedure | - [A01] Attempt to access sensitive data without proper authorization. |
-|           | - [V01] Verify that the system enforces access controls and prevents unauthorized access to sensitive data. |
+| Procedure | -  Attempt to access sensitive data without proper authorization. |
+|           | -  Verify that the system enforces access controls and prevents unauthorized access to sensitive data. |
 | Cleanup | Close the application |
 
 ### 7.18  SP.AL.01
@@ -489,8 +489,8 @@ Here list all the related test cases for this feature.
 | Estimated Time Needed | 15 minutes |
 | Dependency | User must have access to audit logs |
 | Setup | User must be logged into the application with access to audit logs |
-| Procedure | - [A01] Perform various actions within the application, such as accessing data or modifying settings. |
-|           | - [V01] Verify that all user actions and system events are accurately recorded in the audit logs. |
+| Procedure | -  Perform various actions within the application, such as accessing data or modifying settings. |
+|           | -  Verify that all user actions and system events are accurately recorded in the audit logs. |
 | Cleanup | Close the application |
 
 ## 8. Test Results
