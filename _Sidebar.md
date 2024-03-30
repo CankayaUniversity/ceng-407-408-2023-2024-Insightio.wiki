@@ -16,6 +16,8 @@
 
 ### [Project Presentation 407 ][projectpresentation]
 
+### [Test Plan][Test Plan]
+
 [home]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Home
 [workplan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Ceng‐407-Project-Work-Plan
 [literaturereview]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Literature-Review
