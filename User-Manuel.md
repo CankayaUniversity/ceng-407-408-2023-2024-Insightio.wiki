@@ -139,4 +139,7 @@ Users can add new cameras to the system or modify existing cameras whether they 
 ![Edit Camera](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/82474697-cab1-42cd-a490-9ab6bdbc7401)
 
 ### 5.10 Settings
-Users can change the system theme as Light, Dark or System Default.PICTURE
+Users can change the system theme as Light, Dark or System Default.
+
+![Settings](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/ce3018ad-ed77-4f15-a651-e5986a3c47a5)
+
