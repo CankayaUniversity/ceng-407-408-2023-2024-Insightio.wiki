@@ -65,9 +65,14 @@ Insightio is only compatible with Windows 10 and WIndows 11 operating systems. T
 
   ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/docs/assets/wiki-images/RunServer.jpeg)
 
-* Add Camera Configuration to MongoDB.
+* Add MongoDB Configuration.
 
-![Screenshot 2024-05-11 181752](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/4d3399e5-3e25-4411-9015-3545665be4dd)
+  * Connect to localhost:27017 in MongoDB Compass.
+  * Create a database called "user-insightio".
+  * Create 3 separate folders called: "CameraSettings", "Users", and "user-insightio".
+  * Create an object as given below without the ID.
+
+![Mongo DB Camera Congiguration](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/4d3399e5-3e25-4411-9015-3545665be4dd)
 
 * To enter your login information using Postman, proceed as follows:
   * Open Postman and navigate to the 'New Request' page.
@@ -75,7 +80,7 @@ Insightio is only compatible with Windows 10 and WIndows 11 operating systems. T
   * In the 'Body' tab, select 'raw' and choose 'JSON' from the dropdown menu.
   * Input the login credentials as demonstrated. 
 
-![Screenshot 2024-05-11 183652](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/9c8bb711-9cc3-4ec0-a61a-1a831c5dd086)
+![Postman](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/9c8bb711-9cc3-4ec0-a61a-1a831c5dd086)
 
 * To run UI, it is recommended to use VS Code. Execute the "yarn dev" command.
 
@@ -86,27 +91,27 @@ Simple steps to help using the Insightio platform effectively.
 ### 5.1 Login
 Enter your username and password, upon successful authentication, you will gain access to the application.
 
-![Screenshot 2024-05-11 182819](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/e823ab2e-91a4-4cc0-acb3-9252cba27c48)
+![Login](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/e823ab2e-91a4-4cc0-acb3-9252cba27c48)
 
 ### 5.2 Main Dashboard
 The main page of the application serves as a central hub for various functionalities, including camera selection, target selection, and chart viewing.
 
-![Screenshot 2024-05-11 182058](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/a3c54ef0-3222-49da-9906-5d54a5d7c61e)
+![Dashboard](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/a3c54ef0-3222-49da-9906-5d54a5d7c61e)
 
 ### 5.3 Select Time Frame
 You can utilize the drop-down menu to choose a time frame for the chart.
 
-![Screenshot 2024-05-11 182111](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/04a11f84-252b-4bc9-8d89-78e1086a3c75)
+![Time Frame](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/04a11f84-252b-4bc9-8d89-78e1086a3c75)
 
 ### 5.4 Select Target
 Select target objects to count.
 
-![Screenshot 2024-05-11 182131](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/624cedeb-3d82-4f78-b87f-d3e6035f9a05)
+![Select Target](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/624cedeb-3d82-4f78-b87f-d3e6035f9a05)
 
 ### 5.5 Account Page
 Users can update their account information using this page.
 
-![Screenshot 2024-05-11 182145](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/92d2a6de-7595-4ddd-aeb4-8214ca9b366b)
+![Account Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/92d2a6de-7595-4ddd-aeb4-8214ca9b366b)
 
 ### 5.6 Configure Camera settings
 Within the camera configuration page, users have the capability to manage cameras, whether built-in or IP, and customize tracking parameters. This includes:
@@ -114,24 +119,24 @@ Within the camera configuration page, users have the capability to manage camera
   * Target Selection for Counting
   * Drawing Zones for Targets
 
-![Screenshot 2024-05-11 182235](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/cf2078b3-ede7-4218-b273-b6b06116e13a)
+![Camera Settings](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/cf2078b3-ede7-4218-b273-b6b06116e13a)
 
-![Screenshot 2024-05-11 182401](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/d6902ded-d43c-4acc-99f8-449e7528309f)
+![Camera Settings - IP](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/d6902ded-d43c-4acc-99f8-449e7528309f)
 
 #### 5.6.1 Choose Targets
 Users can designate specific targets they wish to count within camera feeds.
 
-![Screenshot 2024-05-11 182955](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/a21ea42a-5dbf-4508-9718-d49a8d4fac92)
+![Choose Targets](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/a21ea42a-5dbf-4508-9718-d49a8d4fac92)
 
 #### 5.6.2 Choose Draw Zones
 Users can define zones within camera feeds for target tracking purposes. These zones can be delineated as either lines or rectangles.
 
-![Screenshot 2024-05-11 182317](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/da137217-a919-4dbd-be70-1bb7d2f6d771)
+![Draw Zones](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/da137217-a919-4dbd-be70-1bb7d2f6d771)
 
 #### 5.6.3 Add/Edit Camera
 Users can add new cameras to the system or modify existing cameras whether they are built-in or IP cameras.
 
-![Screenshot 2024-05-11 182441](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/82474697-cab1-42cd-a490-9ab6bdbc7401)
+![Edit Camera](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/76682352/82474697-cab1-42cd-a490-9ab6bdbc7401)
 
 ### 5.10 Settings
 Users can change the system theme as Light, Dark or System Default.PICTURE
