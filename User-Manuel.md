@@ -45,25 +45,35 @@ Insightio is only compatible with Windows 10 and WIndows 11 operating systems. T
 * [Download](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/releases/tag/v0.0.1) the Insightio at the GitHub page. The [zip file](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/archive/refs/tags/v0.0.1.zip) is the source code and base documents of Insightio.
 
 * For setting up InsightioTracker and InsightioUI, it is recommended to use Visual Studio Code.
-  PICTURE
+
+  ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/docs/assets/wiki-images/OpenVSCode.png)
 
 * Follow the instructions in the [InsightioTracker's README.md](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/tree/main/InsightioTracker#build-instructions) to set up the virtual environment, install dependencies, and configure PyTorch.
 
 * [Setting up UI](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/tree/main/InsightioUI/insightio-ui#project-setup)
 
-* Open IntelliJ and run the server. PICTURE
 
-* Load Maven dependencies from IntelliJ. PICTURE
+* Open IntelliJ and run the server.
 
-* Run Server. PICTURE
+  ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/docs/assets/wiki-images/OpenIntelliJ.jpeg)
 
-* Add Camera Configuration to MongoDB
+* Load Maven dependencies from IntelliJ.
+
+  ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/docs/assets/wiki-images/MavenDependencies.jpeg)
+
+* Run Server.
+
+  ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/docs/assets/wiki-images/RunServer.jpeg)
+
+* Add Camera Configuration to MongoDB. PICTURE
 
 * To enter your login information using Postman, proceed as follows:
   * Open Postman and navigate to the 'New Request' page.
   * Select 'POST' as the method and use the URL: http://localhost:8091/users.
   * In the 'Body' tab, select 'raw' and choose 'JSON' from the dropdown menu.
-  * Input the login credentials as demonstrated. PICTURE
+  * Input the login credentials as demonstrated. 
+
+PICTURE
 
 * To run UI, it is recommended to use VS Code. Execute the "yarn dev" command.
 
@@ -86,11 +96,12 @@ Within the camera configuration page, users have the capability to manage camera
   * Adding or Editing Cameras
   * Target Selection for Counting
   * Drawing Zones for Targets
+PICTURE
 #### 5.6.1 Choose Targets
-Users can designate specific targets they wish to count within camera feeds.
+Users can designate specific targets they wish to count within camera feeds.PICTURE
 #### 5.6.2 Choose Draw Zones
-Users can define zones within camera feeds for target tracking purposes. These zones can be delineated as either lines or rectangles.
+Users can define zones within camera feeds for target tracking purposes. These zones can be delineated as either lines or rectangles.PICTURE
 #### 5.6.3 Add/Edit Camera
-Users can add new cameras to the system or modify existing cameras whether they are built-in or IP cameras.
+Users can add new cameras to the system or modify existing cameras whether they are built-in or IP cameras.PICTURE
 ### 5.10 Settings
-Users can change the system theme as Light, Dark or System Default.
+Users can change the system theme as Light, Dark or System Default.PICTURE
