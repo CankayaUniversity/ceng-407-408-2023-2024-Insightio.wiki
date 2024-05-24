@@ -734,16 +734,13 @@ The technical backbone of the platform is composed of a server with that directl
 
 ### 2.3.1. Designing User Interfaces:
 
-* 	Account Creation: Simplified procedure for opening an account.
-* 	License Procurement: Secure and efficient commercial license acquisition.       
+* 	Account Creation: Simplified procedure for opening an account.       
 * 	Camera Setup: Tracking zones and object classes are intuitively configured.
 * 	Statistics Access: User-friendly presentation of statistical data through charts.
 
 ### 2.3.2. Overview of Functional Requirements:
 
 * 	User authentication: Strong security to allow users to log in.
-* 	Email Verification: Safely validate user accounts' emails.
-* 	License management is the effective administration of business licenses.
 * 	Camera Configuration: An easy-to-use configuration for both object tracking and cameras.
 * 	Zone Definition: Creating polygonal zones for accurate tracking.
 * 	Object Counting and Tracking: Reliable tracking is achieved with server-side scripts.
@@ -761,6 +758,8 @@ Insightio operates within a framework of constraints and assumptions that influe
 ### 2.4.1. Constraints
 
 * 	Technology Compatibility: Supervision and YOLO models are integrated with Javascript, SvelteJS, Kotlin, and Python to form the foundation of Insightio. The compatibility of these technologies may impose limitations or restrictions that could affect the platform's functionality.
+
+* 	Hardware Requirements: The object detection features of Insightio require GPUs to support CUDA, so it must be installed on hardware that meets the requirements. Lack of CUDA support can severely impair functionality and performance, reducing operational effectiveness. 
 
 * 	Network Dependency: In order to ensure smooth data transfer between the server and frontend, the platform relies on a dependable network connection. The processing and visualization of data in real time may be impacted by any network connectivity issues or disruptions.
 
@@ -796,20 +795,14 @@ The interface of Insightio is designed to provide an intuitive and user-friendly
 •	System must allow passwords to be at least 8 characters long and to include at least one uppercase, one lowercase, one special character and one number.
 •	Upon successful registration, the system shall send a confirmation email to the provided email address for account verification.
 •	The user interface shall include a login page with fields for username and password.
-•	Users shall have the option to reset their password via a 'Forgot Password' link on the login page.
 
-#### 3.1.2. License Procurement
-
-•	After successful login, users shall be able to access a section for procuring a commercial license.
-•	The license procurement process shall guide users through selecting the appropriate licensing options and making the necessary payments securely.
-
-#### 3.1.3. Camera Setup
+#### 3.1.2. Camera Setup
 
 •	The system shall provide a dashboard for users to add and configure cameras.
 •	Users shall be able to specify the class of objects they intend to track for each camera.
 •	Optionally, users may define polygonal zones on camera images to restrict counting to specific areas.
 
-#### 3.1.4. Statistics Access
+#### 3.1.3. Statistics Access
 
 •	Upon successful camera configuration, users shall have access to statistical information related to the tracked subject such as average population, rush and non-peek hours.
 •	The platform shall offer an intuitive interface for users to view and interact with the generated charts and plots.
@@ -825,47 +818,38 @@ The particular functional requirements that specify how the Insightio platform b
 •	Failed login attempts shall trigger appropriate error messages for incorrect credentials.
 •	Successful authentication shall grant users access to their personalized dashboard.
 
-#### 3.2.2. Email Verification
 
-•	Upon successful registration, the system shall send a verification email to the provided address.
-•	Users must confirm their registration by clicking the verification link within the email.
-
-#### 3.2.3. License Management
-
-•	Users shall be able to select and purchase a suitable commercial license from the available options.
-•	The system shall generate and associate a unique license key with each purchased license.
-
-#### 3.2.4. Camera Configuration
+#### 3.2.2. Camera Configuration
 
 •	Users shall be able to add new cameras to their account, providing necessary details such as camera name and IP address.
 •	For each camera, users shall be able to specify the class of objects they wish to track.
 
-#### 3.2.5. Zone Definition
+#### 3.2.3. Zone Definition
 
 •	Optionally, users may define polygonal zones on camera images to restrict counting to particular areas of interest.
 •	The system shall provide an intuitive interface for users to draw and modify these zones.
 
-#### 3.2.6. Object Counting and Tracking
+#### 3.2.4. Object Counting and Tracking
 
 •	Once cameras are configured, a server-side script shall execute to perform object counting and tracking.
 •	The script shall run concurrently for each active camera, relaying gathered information to the server.
 
-#### 3.2.7. Data Processing
+#### 3.2.5. Data Processing
 
 •	The server shall process the received data from active cameras for transmission to the platform's frontend.
 •	Data processing shall include aggregation and formatting of object count information.
 
-#### 3.2.8. Statistical Visualization
+#### 3.2.6. Statistical Visualization
 
 •	The platform shall generate charts and plots based on the received object count data.
 •	Users shall have the ability to select specific time periods (day, week, month, year, etc.) for visualization.
 
-#### 3.2.9. User Password Reset
+#### 3.2.7. User Password Reset
 
 •	The system shall allow users to reset their password by providing their registered email address.
 •	A password reset link shall be sent to the user's email for security verification.
 
-#### 3.2.10. Error Handling and Logging
+#### 3.2.8. Error Handling and Logging
 
 •	The platform shall implement robust error handling mechanisms to gracefully manage unexpected events.
 •	Detailed logs shall be maintained to track system behavior and aid in debugging processes.
