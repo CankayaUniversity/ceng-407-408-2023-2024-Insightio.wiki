@@ -1,5 +1,5 @@
 ## 1. Introduction
-The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to create an account, obtain a commercial license, set up cameras, and define classes for monitored objects. This section explains the system design and user perspective of Insightio.
+The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to create an account, set up cameras, and define classes for monitored objects. This section explains the system design and user perspective of Insightio.
 ### 1.1. Purpose
 Software Design Document provides a comprehensive overview of the architecture and system design of the Insightio application. In this document, functionality and system design are explained from the user's perspective. Its purpose is to offer users a holistic view.
 ### 1.2. Definitions
@@ -37,9 +37,9 @@ UI | Interface between the user and the application
 
 The system is designed as a comprehensive platform offering users crowd and object counting capabilities, providing valuable statistical insights to businesses. Operating under the brand name "Insightio," the platform is accessible through a user-friendly web interface and offers simplicity from account creation to data analysis with the business-specific account.
 
-Users engage with Insightio by creating accounts, a straightforward process involving the provision of basic details such as email addresses, usernames, and secure passwords. Users must extend their accounts by procuring licenses during the registration process, each associated with a unique license key.
+Users engage with Insightio by creating accounts, a straightforward process involving the provision of basic details such as email addresses, usernames, and secure passwords.
 
-The core functionality of Insightio revolves around real-time counting and tracking. Upon successful account creation and license procurement, users can configure cameras, define tracking settings, and initiate the counting process. The platform seamlessly communicates with cameras, retrieves data, and employs advanced AI algorithms for object recognition and tracking.
+The core functionality of Insightio revolves around real-time counting and tracking. Upon successful account creation, users can configure cameras, define tracking settings, and initiate the counting process. The platform seamlessly communicates with cameras, retrieves data, and employs advanced AI algorithms for object recognition and tracking.
 
 Users have the flexibility to configure cameras, provide device URLs, choose target classes, and define capture zones for concentrated counting efforts. The server manages the distribution of camera settings to the counting software, ensuring accurate and reliable recording based on user-configured parameters.
 
