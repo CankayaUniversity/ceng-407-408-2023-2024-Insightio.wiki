@@ -68,7 +68,7 @@ While the current architecture primarily focuses on local data handling and proc
 ### 3.2. Decomposition Description
 
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/72575433/4488e4b2-e3de-4e99-adc2-4188461d1b31">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/65fcb251-066e-465c-a148-69c8d6a050a4">
 </p>
 
 ## 4. System Modelling
@@ -112,12 +112,13 @@ While the current architecture primarily focuses on local data handling and proc
 
 #### 4.4.1. INS-UC-004 Sequence Diagram
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/824f917e-3f01-4364-bc8f-493b23234c38">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/902e3b49-3702-4ea1-b53a-86eaf6e57007">
 </p>
+
 
 #### 4.4.2. INS-UC-004 Activity Diagram
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/fb43cfd7-7230-4df1-a300-70d890965759">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/6fab5f24-4158-409f-9458-5990cc50b532">
 </p>
 
 ### 4.5. INS-UC-005: Camera Configuration
