@@ -1,6 +1,6 @@
 
 ## **Contents**
-   * [Work Plan](https://docs.google.com/spreadsheets/d/1wlX1xvh39NC-JZS4Wcqcl2kCQ2s6txOuiWpShDskg1Y/edit#gid=436101936)
+   * [Work Plan](https://docs.google.com/spreadsheets/d/1gP4ADp3mIvyXwDHGBjHMSYAdkRhaxARzDrr20DVmpG4/edit#gid=209438433)
    * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Literature-Review)
    * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SRS)
    * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SDD)
