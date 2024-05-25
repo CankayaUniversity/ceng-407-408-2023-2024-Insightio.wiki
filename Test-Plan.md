@@ -3,7 +3,8 @@
 
 | Version No | Description of Changes | Date           |
 |------------|------------------------|----------------|
-| 1.0        | First Version          | March 28, 2024 |
+| 0.0.1      | Pre-Alpha              | May 9,  2024   |
+| 0.1.0      | Alpha                  | May 26, 2024   |
 
 ### 1.2 Overview
 The Insightio platform provides crowd/object counting and tracking solutions for businesses.The use case of the system had been explained in the SRS document. The characteristics of the Insightio will be tested on the system in various settings.
