@@ -1,5 +1,5 @@
 # 1. Introduction  
-The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to establish an account, acquire a commercial license, set up cameras, and define the classes of tracked objects. In this section, Insightio is described in broad strokes.
+The Insightio platform provides crowd/object counting and tracking solutions for businesses. Users have the capability to establish an account, set up cameras, and define the classes of tracked objects. In this section, Insightio is described in broad strokes.
 
 ## 1.1. Purpose
 This SRS is about the Insightio platform, which provides solutions for crowd/object counting and tracking to businesses. In 1. Introduction section, we aimed to give a brief information about the purpose and scope of our system. The 2. General Description section splits into four parts: 2.1 Glossary, include any specialized jargon and terminology used by the system, 2.2 User Characteristics, explains the features of the users, 2.3 Overview of Functional Requirements, describes the functions briefly which are used in the system, 2.4 General Constraints and Assumptions, the system's limits and expectations are defined. The following section, 3. Specific Requirements, comprises three units: 3.1 Interface Requirements, which delineates features for the user interface, such as account setup, camera configuration, and access to statistical data. 3.2 Detailed Function Requirement describes functions with specifications designed based on test-ability principles. 3.3 Non-Functional Requirements elucidate performance and hardware type requirements. The 4. Analysis UML section is composed of two parts: 4.1 Use Cases : This section elaborates in detail on how users will interact with the system and carry out tasks. 4.2 Functional Modeling (DFD): This section, demonstrating the system's boundaries through data flow diagrams, assists us in comprehending the functioning of the system. Additionally, it clarifies the relationships between objects through a data dictionary. The 5. References section encompasses the resources used in the document, including literature, documents, and source materials referenced during analysis and design.
@@ -793,7 +793,6 @@ The interface of Insightio is designed to provide an intuitive and user-friendly
 
 •	The system shall provide a user registration page with fields for username, email, and password.
 •	System must allow passwords to be at least 8 characters long and to include at least one uppercase, one lowercase, one special character and one number.
-•	Upon successful registration, the system shall send a confirmation email to the provided email address for account verification.
 •	The user interface shall include a login page with fields for username and password.
 
 #### 3.1.2. Camera Setup
@@ -1063,8 +1062,9 @@ Alternative Flow for INS-UC-003:
  
 ### 4.4. INS-UC-004: User Account Creation
 
+
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/8133af89-b259-4d40-855c-215f8c07e6e4">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/assets/116788234/b464a5e2-05b4-4b53-ad6a-cece06a11f42">
 </p>
 
 Use Case Name: INS-UC-004
@@ -1073,7 +1073,7 @@ Related Use Cases: -
 
 Actors: User, System Server
 
-Description: The procedure through which a user creates an account on the Insightio platform is represented by this use case. It includes necessary actions like supplying an email address, generating a username, and establishing a strong password. Furthermore, users can extend this process by obtaining a license during account creation, for personal or enterprise use. A distinct license key produced by the system server is associated with the license procurement process.                                                                                      
+Description: The procedure through which a user creates an account on the Insightio platform is represented by this use case. It includes necessary actions like supplying an email address, generating a username, and establishing a strong password.                                                                                     
 
 Preconditions:
 
@@ -1084,20 +1084,16 @@ Preconditions:
 Postconditions:
 
 * 	The user has successfully created an account on Insightio.
-* 	If selected, the user has procured a license during the account creation process.
-* 	If a license was procured, the system has associated a unique license key with the user’s account.
 
 Main Flow for INS-UC-004:
  
 1.	The user initiates the account creation process by visiting the Insightio website.
 2.	The system prompts the user to enter their email address, desired username, and a secure password.
 3.	Upon successful submission, the system verifies the provided information and creates a new user account.
-4.	Optionally, the user may choose to extend the account creation process by selecting either an enterprise or personal license procurement.
-5.	If the user selects a license, the system guides them through the license procurement process, associating a unique license key generated by the system server with the user's account.
 
 Alternative Flow for INS-UC-004:
 
-4.a. If there is an issue during the license procurement process (e.g., payment failure), the system provides appropriate error messages.
+4.a. If there is an issue during the account creation process (e.g., password minimum length requirement), the system provides appropriate error messages.
 
 ### 4.5. INS-UC-005: Camera Configuration
 
@@ -1163,9 +1159,9 @@ Transitioning to Level 1, a more comprehensive exploration unveils specific proc
 ## 6. Conclusion
 In summary, Insightio is a platform designed to meet businesses' crowd and object counting and tracking needs. This Software Requirements Specification (SRS) document provides an objective overview of the system's purpose, scope, and functional details.
 
-The platform streamlines critical operations such user account creation, commercial license acquisition, camera setting, and statistical data access. It caters to a variety of user roles, including business owners, operations managers, security personnel, data analysts, general users, and technical support staff, with features tailored to their specific needs and technical competence.
+The platform streamlines critical operations such user account creation, camera setting, and statistical data access. It caters to a variety of user roles, including business owners, operations managers, security personnel, data analysts, general users, and technical support staff, with features tailored to their specific needs and technical competence.
 
-The functional requirements emphasize clear and testable specifications and cover critical areas such as user authentication, license administration, camera setup, real-time tracking, and data processing. Security, performance, fault tolerance, maintainability, internationalization, server system capacity, connectivity, usability, documentation, and data accuracy are examples of non-functional requirements.
+The functional requirements emphasize clear and testable specifications and cover critical areas such as user authentication, camera setup, real-time tracking, and data processing. Security, performance, fault tolerance, maintainability, internationalization, server system capacity, connectivity, usability, documentation, and data accuracy are examples of non-functional requirements.
 
 The use cases present practical situations exhibiting user interactions with the platform, hence assisting in a thorough knowledge of system functionality
 
