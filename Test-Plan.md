@@ -114,7 +114,11 @@ Makes it easier for the client interface and the server to exchange camera setti
 
 ##### 6.2.1.2 	Authenticate Users (CS.AU)
 
-Oversees the safe exchange of login credentials between the client and server, enabling platform access while guarding against illegal use.
+Oversees the safe exchange of login credentials between the client and server, enabling platform access while guarding against illegal use and reset password with having "Reset Password" option.
+
+##### 6.2.1.3 	Account Operations (CS.AO)
+
+Enables users to add/edit their accounts to server by entering personal information like a username, email address, account picture and password; includes data integrity and security validations.
 
 #### 6.2.2 Test Cases
 
@@ -127,6 +131,8 @@ Oversees the safe exchange of login credentials between the client and server, e
 | CS.CC.03|     M    | Edit a camera.                                            |
 | CS.AU.01|     H    | Enter invalid credentials for login.                      |
 | CS.AU.02|     H    | Enter valid credentials for login.                        |
+| CS.AU.03|     M    | Reset password with "Forget Password" option.             |
+| CS.AO.01|     M    | Add Account Picture.                                      |
 
 ### 6.3 AI Driven Object Tracking (AI)
 
@@ -342,7 +348,37 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that logging in to the application with valid credentials is done. |
 | Cleanup | Close the application |
 
-### 7.9 AI.ZD.01
+### 7.9 CS.AU.03
+
+| TC_ID   | CS.AU.03 |
+|---------|----------|
+| Purpose | Reset Password |
+| Requirements | User should be created |
+| Priority | Medium |
+| Estimated Time Needed | 1 Minutes |
+| Dependency | User must exist in the database |
+| Setup | Application must be provided |
+| Procedure | -  Go to the Login page. |
+|           | -  Click to "Reset Password" button. |
+|           | -  Observe that resetting of password is done. |
+| Cleanup | Close the application |
+
+### 7.10 CS.AO.01
+
+| TC_ID   | CS.AO.01 |
+|---------|----------|
+| Purpose | Add Account Picture |
+| Requirements | User should be created |
+| Priority | Medium |
+| Estimated Time Needed | 1 Minutes |
+| Dependency | User must logged into system.|
+| Setup | Application must be provided |
+| Procedure | -  Go to the Account page. |
+|           | -  Click to "Account Picture" button. |
+|           | -  Observe that saving picture to database is successfull. |
+| Cleanup | Close the application |
+
+### 7.11 AI.ZD.01
 
 | TC_ID   | AI.ZD.01 |
 |---------|----------|
@@ -359,7 +395,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that the system allows users to accurately define polygonal zones without encountering any errors. |
 | Cleanup | Close the application |
 
-### 7.10 AI.OCT.01
+### 7.12 AI.OCT.01
 
 | TC_ID   | AI.OCT.01 |
 |---------|-----------|
@@ -375,7 +411,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that the system accurately identifies and tracks specific objects within the defined zones without errors. |
 | Cleanup | Close the application |
 
-### 7.11 AI.OCT.02
+### 7.13 AI.OCT.02
 
 | TC_ID   | AI.OCT.02 |
 |---------|-----------|
@@ -391,7 +427,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that the system accurately maintains object tracking even in low-light conditions or with partially obscured objects. |
 | Cleanup | Close the application |
 
-### 7.12 AI.DA.01
+### 7.14 AI.DA.01
 
 | TC_ID   | AI.DA.01 |
 |---------|----------|
@@ -407,7 +443,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that the system consistently achieves high accuracy in object counting and tracking without errors. |
 | Cleanup | Close the application |
 
-### 7.13 AI.RTOR.01
+### 7.15 AI.RTOR.01
 
 | TC_ID     | AI.RTOR.01 |
 |-----------|------------|
@@ -423,7 +459,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |            | -  Observe that the system accurately recognizes and classifies objects in real-time without errors. |
 | Cleanup   | Close the application |
 
-### 7.14 SP.RT.01
+### 7.16 SP.RT.01
 
 | TC_ID   | SP.RT.01 |
 |---------|----------|
@@ -437,7 +473,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe the system's response time and ensure it meets performance benchmarks without delays. |
 | Cleanup | Close the application |
 
-### 7.15 SP.RT.02
+### 7.17 SP.RT.02
 
 | TC_ID   | SP.RT.02 |
 |---------|----------|
@@ -451,7 +487,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Observe that the application effectively manages RAM usage without excessive consumption or performance degradation. |
 | Cleanup | Close the application |
 
-### 7.16 SP.PH.01
+### 7.18 SP.PH.01
 
 | TC_ID   | SP.PH.01 |
 |---------|----------|
@@ -465,7 +501,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Verify that the system securely hashes the password and stores it in the database. |
 | Cleanup | Close the application |
 
-### 7.17 SP.AC.01
+### 7.19 SP.AC.01
 
 | TC_ID   | SP.AC.01 |
 |---------|----------|
@@ -479,7 +515,7 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 |           | -  Verify that the system enforces access controls and prevents unauthorized access to sensitive data. |
 | Cleanup | Close the application |
 
-### 7.18  SP.AL.01
+### 7.20  SP.AL.01
 
 | TC_ID   | SP.AL.01 |
 |---------|----------|
@@ -505,6 +541,8 @@ Logs all user actions and system events to provide a comprehensive audit trail f
 | CS.CC.03 | Pass   | M        | Edited camera settings transmitted server successfully. |
 | CS.AU.01 | Pass   | H        | Logging in to the application with invalid credentials is not allowed. |
 | CS.AU.02 | Pass   | H        | Logged in to the application with valid credentials successfully. |
+| CS.AU.03 | Fail   | M        | Resetting password is unsuccessful. |
+| CS.AO.01 | Fail   | M        | Adding picture to database is unsuccessful. |
 | AI.ZD.01 | Pass   | H        | Users were able to accurately define polygonal zones on camera images. |
 | AI.OCT.01| Pass   | H        | The system accurately identified, counted, and tracked specific objects. |
 | AI.OCT.02| Pass   | M        | The system successfully maintained accurate object tracking even in challenging conditions. |
