@@ -32,4 +32,4 @@
 [projectpresentation]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project%20Presentation%20CENG407.pdf
 [Test Plan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Test-Plan
 [User Manuel]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/User-Manuel
-[projectposter]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project-Poster.jpg
+[projectposter]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project-Poster.pdf
