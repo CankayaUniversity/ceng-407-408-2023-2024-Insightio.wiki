@@ -6,6 +6,7 @@ This manual serves as a comprehensive guide for effectively utilizing our softwa
 |     Date     |  Version |    Release Name     |
 |--------------|----------|---------------------|
 |  09.05.2024  |  v0.0.1  |  Pre-alpha Release  |
+|  26.05.2024  |  v0.1.0  |  Alpha Release      |
 
 ### 1.2 Glossary
 
