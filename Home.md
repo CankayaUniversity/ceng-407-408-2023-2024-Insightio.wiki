@@ -10,6 +10,8 @@
    * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Test-Plan)
    * [User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/User-Manuel)
    * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project-Poster.pdf)
+   * [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Demo-Video)
+
    
 
 ## **Team Members**
