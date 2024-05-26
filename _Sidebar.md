@@ -14,6 +14,8 @@
 
 ### [Project Report 407][projectreport]
 
+### [Project Report 408][projectreport408]
+
 ### [Project Presentation 407 ][projectpresentation]
 
 ### [Test Plan][Test Plan]
@@ -31,6 +33,7 @@
 [sdd]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/SDD
 [website]: https://cankayauniversity.github.io/ceng-407-408-2023-2024-Insightio/#what-is-insightio
 [projectreport]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Report-407
+[projectreport408]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Report-408
 [projectpresentation]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project%20Presentation%20CENG407.pdf
 [Test Plan]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Test-Plan
 [User Manuel]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/User-Manuel
