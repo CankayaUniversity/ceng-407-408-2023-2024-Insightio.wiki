@@ -26,6 +26,8 @@
 
 ### [Project Demo Video][demovideo]
 
+### [Project Presentation 408][projectpresentation408]
+
 [home]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Home
 [workplan]:https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Ceng%E2%80%90408-Project-Work-Plan
 [literaturereview]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Literature-Review
@@ -39,3 +41,4 @@
 [User Manual]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/User-Manual
 [projectposter]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Poster
 [demovideo]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/wiki/Project-Demo-Video
+[projectpresentation408]: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Insightio/blob/main/Project%20Presentation%20CENG408.pdf
